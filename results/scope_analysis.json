@@ -1,0 +1,29 @@
+{
+ "paragraphs": {
+  "all": {
+   "total": 2611,
+   "mention_edited_word": 262,
+   "share": 0.1
+  },
+  "with_not": {
+   "total": 198,
+   "mention_edited_word": 38,
+   "share": 0.192
+  },
+  "with_digit": {
+   "total": 165,
+   "mention_edited_word": 12,
+   "share": 0.073
+  }
+ },
+ "scope_missed": {
+  "drop_negation": {
+   "missed": 21,
+   "trials": 141
+  },
+  "change_number": {
+   "missed": 13,
+   "trials": 147
+  }
+ }
+}

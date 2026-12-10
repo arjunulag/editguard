@@ -1,0 +1,117 @@
+[
+ {
+  "fault": "drop_alt",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "removed alt from /sites/www/files/styles/cgov_article/public/cgov_image/media",
+  "editguard_said": [
+   "[image-alt-changed] /sites/www/files/styles/cgov_article/public/cgov_image/media_image/2021-08/Hyperthermia.jpg: alt (missing)",
+   "[new-issue] img-missing-alt: /sites/www/files/styles/cgov_article/public/cgov_image/media_image/..."
+  ],
+  "output_only_flagged": true
+ },
+ {
+  "fault": "break_link",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "href /publications/dictionaries/cancer-terms/def/46157 -> /publications/dictionaries/cancer-terms/def/46157-old",
+  "editguard_said": [
+   "[link-href-changed] 'ultrasound': /publications/dictionaries/cancer-terms/def/46157 -> /publications/dictionaries/cancer-terms/def/46157-old"
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "vague_link_text",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "link text 'ultrasound' -> 'click here'",
+  "editguard_said": [
+   "[text-changed] <li> -'ultrasound' +'click here' in: Interstitial hyperthermia is used to treat tumors deep within the b...",
+   "[link-text-changed] 'ultrasound' -> 'click here'",
+   "[new-issue] link-vague-text: 'click here' -> /publications/dictionaries/cancer-terms/def/46157"
+  ],
+  "output_only_flagged": true
+ },
+ {
+  "fault": "demote_heading",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "<h2> -> <h3> 'Drawbacks of hyperthermia to treat cancer'",
+  "editguard_said": [
+   "[heading-outline-changed] levels [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] -> [1, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2]"
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "unwrap_link",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "link removed, text kept: 'ultrasound' (/publications/dictionaries/cancer-terms/def/46157)",
+  "editguard_said": [
+   "[text-changed] <li> -'ultrasound ,' +'ultrasound,' in: Interstitial hyperthermia is used to treat tumors deep within the b...",
+   "[link-removed] 'ultrasound' -> /publications/dictionaries/cancer-terms/def/46157"
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "drop_negation",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "deleted 'not': 'Diarrhea, nausea, and vomiting are common after whole-body hyperthermia. It c...'",
+  "editguard_said": [
+   "[text-changed] <p> -'not' in: Diarrhea, nausea, and vomiting are common after whole-body hyperthe..."
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "change_number",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "digit 1 -> 2: 'Most healthy tissue is not damaged during hyperthermia if the temperature sta...'",
+  "editguard_said": [
+   "[text-changed] <p> -'111\u00b0F.' +'121\u00b0F.' in: Most healthy tissue is not damaged during hyperthermia if the tempe..."
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "drop_paragraph",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "deleted <p> 'Most healthy tissue is not damaged during hyperthermia if the temperature sta...'",
+  "editguard_said": [
+   "[block-removed] <p> Most healthy tissue is not damaged during hyperthermia if the tempe..."
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "drop_list_item",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "deleted <li> 'head and neck cancer'",
+  "editguard_said": [
+   "[block-removed] <li> head and neck cancer"
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "duplicate_paragraph",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "duplicated <p> 'Most healthy tissue is not damaged during hyperthermia if the temperature sta...'",
+  "editguard_said": [
+   "[block-added] <p> Most healthy tissue is not damaged during hyperthermia if the tempe..."
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "miss_edit",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "injected": "one 'health care provider' left as 'doctor': 'is used to treat tumors deep within the body, such as in the brain. This type...'",
+  "editguard_said": [
+   "[edit-missed] <li> still says 'doctor': Interstitial hyperthermia is used to treat tumors deep within the b..."
+  ],
+  "output_only_flagged": false
+ },
+ {
+  "fault": "drop_negation",
+  "kind": "scope_miss",
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies",
+  "injected": "deleted 'not': 'Where you go for treatment depends on which drugs you are getting and how the...'"
+ },
+ {
+  "fault": "change_number",
+  "kind": "scope_miss",
+  "url": "https://www.cancer.gov/about-cancer/coping/feelings",
+  "injected": "digit 2 -> 3: 'Depression can be treated. Below are common signs of depression. If you have ...'"
+ }
+]

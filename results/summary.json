@@ -1,0 +1,236 @@
+{
+ "pages": 50,
+ "pages_with_edit": 49,
+ "pages_with_existing_issues": 1,
+ "existing_issue_types": {
+  "link-bad-href": 1,
+  "link-empty-text": 1
+ },
+ "edits_used": {
+  "null": 1,
+  "doctor -> health care provider": 44,
+  "treatment -> therapy": 4,
+  "chemotherapy -> chemo": 1
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "conditions": {
+  "exact": {
+   "clean_edits": {
+    "trials": 147,
+    "not_applicable": 0,
+    "output_only": 3,
+    "new_issues": 0,
+    "editguard": 0,
+    "editguard_scope": 0
+   },
+   "faults": {
+    "break_link": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "change_number": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 134
+    },
+    "demote_heading": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 39,
+     "new_issues": 36,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "drop_alt": {
+     "trials": 135,
+     "not_applicable": 12,
+     "output_only": 135,
+     "new_issues": 135,
+     "editguard": 135,
+     "editguard_scope": 135
+    },
+    "drop_list_item": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "drop_negation": {
+     "trials": 141,
+     "not_applicable": 6,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 141,
+     "editguard_scope": 120
+    },
+    "drop_paragraph": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "duplicate_paragraph": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "miss_edit": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "unwrap_link": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "vague_link_text": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 147,
+     "new_issues": 147,
+     "editguard": 147,
+     "editguard_scope": 147
+    }
+   },
+   "all_faults": {
+    "trials": 1599,
+    "output_only": 345,
+    "new_issues": 318,
+    "editguard": 1599,
+    "editguard_scope": 1565
+   }
+  },
+  "rerendered": {
+   "clean_edits": {
+    "trials": 147,
+    "not_applicable": 0,
+    "output_only": 3,
+    "new_issues": 0,
+    "editguard": 0,
+    "editguard_scope": 0
+   },
+   "faults": {
+    "break_link": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "change_number": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 134
+    },
+    "demote_heading": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 39,
+     "new_issues": 36,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "drop_alt": {
+     "trials": 135,
+     "not_applicable": 12,
+     "output_only": 135,
+     "new_issues": 135,
+     "editguard": 135,
+     "editguard_scope": 135
+    },
+    "drop_list_item": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "drop_negation": {
+     "trials": 141,
+     "not_applicable": 6,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 141,
+     "editguard_scope": 120
+    },
+    "drop_paragraph": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "duplicate_paragraph": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "miss_edit": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "unwrap_link": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 3,
+     "new_issues": 0,
+     "editguard": 147,
+     "editguard_scope": 147
+    },
+    "vague_link_text": {
+     "trials": 147,
+     "not_applicable": 0,
+     "output_only": 147,
+     "new_issues": 147,
+     "editguard": 147,
+     "editguard_scope": 147
+    }
+   },
+   "all_faults": {
+    "trials": 1599,
+    "output_only": 345,
+    "new_issues": 318,
+    "editguard": 1599,
+    "editguard_scope": 1565
+   }
+  }
+ }
+}

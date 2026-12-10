@@ -1,0 +1,355 @@
+[
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/survivorship/cancer-survivorship-did-you-know",
+  "edit": null,
+  "replacements": 0,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hyperthermia",
+  "edit": "doctor -> health care provider",
+  "replacements": 4,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/surgery/lasers",
+  "edit": "doctor -> health care provider",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/angiogenesis-inhibitors-fact-sheet",
+  "edit": "treatment -> therapy",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/photodynamic-therapy",
+  "edit": "doctor -> health care provider",
+  "replacements": 4,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/feelings/stress-fact-sheet",
+  "edit": "chemotherapy -> chemo",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/surgery/cryosurgery",
+  "edit": "doctor -> health care provider",
+  "replacements": 6,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/survivorship/questions",
+  "edit": "doctor -> health care provider",
+  "replacements": 3,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies",
+  "edit": "doctor -> health care provider",
+  "replacements": 5,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/feelings",
+  "edit": "doctor -> health care provider",
+  "replacements": 9,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/talk-with-doctors",
+  "edit": "doctor -> health care provider",
+  "replacements": 16,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/changes-for-family",
+  "edit": "doctor -> health care provider",
+  "replacements": 2,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/spouse-or-partner",
+  "edit": "doctor -> health care provider",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/talk-to-children",
+  "edit": "doctor -> health care provider",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/adjusting-to-cancer/support-groups",
+  "edit": "doctor -> health care provider",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/self-image",
+  "edit": "doctor -> health care provider",
+  "replacements": 9,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/day-to-day/daily-routine",
+  "edit": "doctor -> health care provider",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/day-to-day/faith-and-spirituality",
+  "edit": "treatment -> therapy",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/day-to-day/back-to-work",
+  "edit": "doctor -> health care provider",
+  "replacements": 3,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/survivorship/new-normal",
+  "edit": "treatment -> therapy",
+  "replacements": 15,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/survivorship/follow-up-care",
+  "edit": "doctor -> health care provider",
+  "replacements": 32,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/survivorship/late-effects",
+  "edit": "doctor -> health care provider",
+  "replacements": 37,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/survivorship/family-issues",
+  "edit": "doctor -> health care provider",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/caregiver-support",
+  "edit": "doctor -> health care provider",
+  "replacements": 5,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/caregiver-support/caregiving-after-treatment",
+  "edit": "treatment -> therapy",
+  "replacements": 28,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/coping/caregiver-support/teens",
+  "edit": "doctor -> health care provider",
+  "replacements": 3,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/anemia",
+  "edit": "doctor -> health care provider",
+  "replacements": 3,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat",
+  "edit": "doctor -> health care provider",
+  "replacements": 5,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/appetite-loss",
+  "edit": "doctor -> health care provider",
+  "replacements": 18,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/bleeding-bruising",
+  "edit": "doctor -> health care provider",
+  "replacements": 4,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/nausea-vomiting",
+  "edit": "doctor -> health care provider",
+  "replacements": 13,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/constipation",
+  "edit": "doctor -> health care provider",
+  "replacements": 22,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/nerve-problems",
+  "edit": "doctor -> health care provider",
+  "replacements": 2,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/skin-nail-changes",
+  "edit": "doctor -> health care provider",
+  "replacements": 2,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/diarrhea",
+  "edit": "doctor -> health care provider",
+  "replacements": 17,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/pain",
+  "edit": "doctor -> health care provider",
+  "replacements": 17,
+  "existing_issues": 2,
+  "existing_issue_types": {
+   "link-bad-href": 1,
+   "link-empty-text": 1
+  }
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/urination-changes",
+  "edit": "doctor -> health care provider",
+  "replacements": 3,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/edema",
+  "edit": "doctor -> health care provider",
+  "replacements": 14,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/hair-loss",
+  "edit": "doctor -> health care provider",
+  "replacements": 1,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/infection",
+  "edit": "doctor -> health care provider",
+  "replacements": 2,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema",
+  "edit": "doctor -> health care provider",
+  "replacements": 17,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/memory",
+  "edit": "doctor -> health care provider",
+  "replacements": 2,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/chemotherapy",
+  "edit": "doctor -> health care provider",
+  "replacements": 9,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy",
+  "edit": "doctor -> health care provider",
+  "replacements": 2,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/surgery",
+  "edit": "doctor -> health care provider",
+  "replacements": 7,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/hormone-therapy",
+  "edit": "doctor -> health care provider",
+  "replacements": 4,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/fatigue",
+  "edit": "doctor -> health care provider",
+  "replacements": 7,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/immunotherapy",
+  "edit": "doctor -> health care provider",
+  "replacements": 2,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/types/stem-cell-transplant",
+  "edit": "doctor -> health care provider",
+  "replacements": 6,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ },
+ {
+  "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/sleep-problems",
+  "edit": "doctor -> health care provider",
+  "replacements": 4,
+  "existing_issues": 0,
+  "existing_issue_types": {}
+ }
+]
